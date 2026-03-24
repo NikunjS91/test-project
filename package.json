@@ -1,0 +1,12 @@
+{
+  "name": "test-static-site",
+  "version": "1.0.0",
+  "description": "A simple static site for testing the Vercel Clone builder",
+  "main": "index.js",
+  "scripts": {
+    "build": "mkdir -p dist && cp src/index.html dist/ && cp src/style.css dist/ && cp src/script.js dist/"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
